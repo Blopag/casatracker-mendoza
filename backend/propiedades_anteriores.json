@@ -1,33 +1,5 @@
 [
     {
-        "id": "7532636",
-        "url": "https://www.mendozaprop.com/propiedades/7532636",
-        "titulo": "Terreno / Lote en venta de 3302m2 ubicado en Jesús Nazareno",
-        "precio": "USD 66000",
-        "ubicacion": "Curupayti 2348",
-        "habitaciones": 0,
-        "banos": 0,
-        "superficie": "None m2",
-        "imagen": "https://cdn.mendozaprop.com/mendozaprop/properties/6/3/d95c4b71-b86e-4f6f-9354-dacd121341db_wm.jpeg",
-        "inmobiliaria": "DROZD, Carina Silvana",
-        "descripcion": "\"CARINA DROZD gestiones inmobiliarias VENDE\": LOTE IDEAL Construcción de Galpones o Fraccionamiento para Barrios!. .  DISTRITO JESUS NAZARENO: Calle CURUPAYTI 2348, entre calles Everest y San Francisco del Monte 3050. Orientación Sur. SUPERFICIE: 3.302 m2- Frente: 43,32 m- Fondo: 19,10 m- Lateral Norte 105,85 m- Lateral Sur 107,85 m.  NIVELADO. CERRADO. SERVICIOS: luz y agua potable, pasa por la puerta. Con 3 casas básicas de ladrillos. Báscula propia. VALOR: U$S 66.000.  ESCRITURACION INMEDIATA. OPCIONAL: Venta con lote Adyacente de 13.912 m2, con frente a calle San Francisco del Monte 3050, en U$S 278.000\n",
-        "origen": "MendozaProp"
-    },
-    {
-        "id": "7522662",
-        "url": "https://www.mendozaprop.com/propiedades/7522662",
-        "titulo": "Lote en venta en Barrio Terruño de Brown",
-        "precio": "USD 68000",
-        "ubicacion": "almirante brown 2062 lujan",
-        "habitaciones": 0,
-        "banos": 0,
-        "superficie": "None m2",
-        "imagen": "https://cdn.mendozaprop.com/mendozaprop/properties/2/6/8a6d7bf6-7ad5-4316-a07d-948b709967ad_wm.jpeg",
-        "inmobiliaria": "Zocalo Inmobiliaria",
-        "descripcion": "Zócalo Inmobiliaria ofrece lote en venta en Barrio Terruño de Brown, en una de las zonas con mayor crecimiento y demanda de Chacras de Coria.\n\nBarrio con excelente ubicación y un entorno pensado para disfrutar de tranquilidad, seguridad y una alta proyección de valorización,  con rápidos accesos y a minutos de los principales centros comerciales y gastronómicos. \n\nEl lote que ofrecemos a la venta cuenta con 500 mts2 \n\nCaracterísticas del barrio:\nSeguridad las 24 hs\nServicios subterráneos\nCalles asfaltadas\nCentro comercial de servicios\nFibra óptica\nPaisajismo y amplios espacios verdes\n\nNo dude en consultar para mayor información\n\nMat. 1767",
-        "origen": "MendozaProp"
-    },
-    {
         "portal": "Cocucci",
         "titulo": "Casa en Venta   en Godoy Cruz, Mendoza - Barcelona 1485",
         "precio": "USD72.000",
@@ -50,17 +22,5 @@
         "area": "0 m²",
         "image": "https://static.tokkobroker.com/w_pics/13742460_36251187201908422845393489332407481351301101071591477794711845869643248146136.jpg",
         "descripcion": "Casa en Venta   en Godoy Cruz, Mendoza en Leandro Alem 1548"
-    },
-    {
-        "portal": "Cocucci",
-        "titulo": "Casa en Venta   en Godoy Cruz, Mendoza - Lago Argentino 2299 Godoy Cruz",
-        "precio": "USD65.000",
-        "ubicacion": "Lago Argentino 2299 Godoy Cruz",
-        "link": "https://www.cocucci.com.ar/p/8486993-Casa-en-Venta-en-Godoy-Cruz-Lago-Argentino-2299-Godoy-Cruz",
-        "beds": "3",
-        "baths": "N/A",
-        "area": "0 m²",
-        "image": "https://static.tokkobroker.com/w_pics/8486993_42372298695447535849423797753396455941536860525692991601761838634467959984671.jpg",
-        "descripcion": "Casa en Venta   en Godoy Cruz, Mendoza en Lago Argentino 2299 Godoy Cruz"
     }
 ]
