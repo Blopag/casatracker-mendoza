@@ -1,6 +1,30 @@
 [
     {
         "portal": "Cocucci",
+        "titulo": "Casa en Venta   en Godoy Cruz, Mendoza - Lago Argentino 2299 Godoy Cruz",
+        "precio": "USD65.000",
+        "ubicacion": "Lago Argentino 2299 Godoy Cruz",
+        "link": "https://www.cocucci.com.ar/p/8486993-Casa-en-Venta-en-Godoy-Cruz-Lago-Argentino-2299-Godoy-Cruz",
+        "beds": "3",
+        "baths": "N/A",
+        "area": "0 m²",
+        "image": "https://static.tokkobroker.com/w_pics/8486993_42372298695447535849423797753396455941536860525692991601761838634467959984671.jpg",
+        "descripcion": "Casa en Venta   en Godoy Cruz, Mendoza en Lago Argentino 2299 Godoy Cruz"
+    },
+    {
+        "portal": "Cocucci",
+        "titulo": "Casa en Venta   en Las Heras, Mendoza - Cabo Verón",
+        "precio": "USD70.000",
+        "ubicacion": "Cabo Verón",
+        "link": "https://www.cocucci.com.ar/p/8098349-Casa-en-Venta-en-Las-Heras-Cabo-Verón",
+        "beds": "3",
+        "baths": "N/A",
+        "area": "0 m²",
+        "image": "https://static.tokkobroker.com/w_pics/8098349_92668945321340734860963822521033426779614989140195374449923532143329922117072.jpg",
+        "descripcion": "Casa en Venta   en Las Heras, Mendoza en Cabo Verón"
+    },
+    {
+        "portal": "Cocucci",
         "titulo": "Casa en Venta   en Godoy Cruz, Mendoza - Barcelona 1485",
         "precio": "USD72.000",
         "ubicacion": "Barcelona 1485",
@@ -10,17 +34,5 @@
         "area": "0 m²",
         "image": "https://static.tokkobroker.com/w_pics/8540797_16008246798382281312983364822764578516774781675530772875505964987903786745083.jpg",
         "descripcion": "Casa en Venta   en Godoy Cruz, Mendoza en Barcelona 1485"
-    },
-    {
-        "portal": "Cocucci",
-        "titulo": "Casa en Venta   en Godoy Cruz, Mendoza - Leandro Alem 1548",
-        "precio": "USD75.000",
-        "ubicacion": "Leandro Alem 1548",
-        "link": "https://www.cocucci.com.ar/p/13742460-Casa-en-Venta-en-Godoy-Cruz-Leandro-Alem-1548",
-        "beds": "3",
-        "baths": "N/A",
-        "area": "0 m²",
-        "image": "https://static.tokkobroker.com/w_pics/13742460_36251187201908422845393489332407481351301101071591477794711845869643248146136.jpg",
-        "descripcion": "Casa en Venta   en Godoy Cruz, Mendoza en Leandro Alem 1548"
     }
 ]
