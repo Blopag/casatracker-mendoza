@@ -1,6 +1,18 @@
 [
     {
         "portal": "Cocucci",
+        "titulo": "Casa en Venta   en Maipu, Maipu - Bruno Moron 5511",
+        "precio": "USD80.000",
+        "ubicacion": "Bruno Moron 5511",
+        "link": "https://www.cocucci.com.ar/p/14937001-Casa-en-Venta-en-Maipu-Bruno-Moron-5511",
+        "beds": "2",
+        "baths": "N/A",
+        "area": "100 m²",
+        "image": "https://static.tokkobroker.com/w_pics/14937001_3708328755780136368910844299743568771464688032500868228257464573927238184403.jpg",
+        "descripcion": "Casa en Venta   en Maipu, Maipu en Bruno Moron 5511"
+    },
+    {
+        "portal": "Cocucci",
         "titulo": "Casa en Venta   en Godoy Cruz, Mendoza - Lago Argentino 2299 Godoy Cruz",
         "precio": "USD65.000",
         "ubicacion": "Lago Argentino 2299 Godoy Cruz",
