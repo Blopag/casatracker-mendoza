@@ -1,6 +1,30 @@
 [
     {
         "portal": "Cocucci",
+        "titulo": "Casa en Venta   en Godoy Cruz, Mendoza - Chaco 3362 Barrio supe de Godoy Cruz",
+        "precio": "USD66.000",
+        "ubicacion": "Chaco 3362 Barrio supe de Godoy Cruz",
+        "link": "https://www.cocucci.com.ar/p/9563282-Casa-en-Venta-en-Godoy-Cruz-Chaco-3362-Barrio-supe-de-Godoy-Cruz",
+        "beds": "-",
+        "baths": "N/A",
+        "area": "0 m²",
+        "image": "https://static.tokkobroker.com/w_pics/9563282_96141329469485061763368167772968170616908139868075369937237898886803118010416.jpg",
+        "descripcion": "Casa en Venta   en Godoy Cruz, Mendoza en Chaco 3362 Barrio supe de Godoy Cruz"
+    },
+    {
+        "portal": "Cocucci",
+        "titulo": "Casa en Venta   en Godoy Cruz, Mendoza - Africa 138, B° El Cardenal, Godoy Cruz",
+        "precio": "USD55.600",
+        "ubicacion": "Africa 138, B° El Cardenal, Godoy Cruz",
+        "link": "https://www.cocucci.com.ar/p/7993048-Casa-en-Venta-en-Godoy-Cruz-Africa-138,-B°-El-Cardenal,-Godoy-Cruz",
+        "beds": "3",
+        "baths": "N/A",
+        "area": "0 m²",
+        "image": "https://static.tokkobroker.com/w_pics/7993048_47256229767549380336963421985339265748997103843652825614055612202206519698851.jpg",
+        "descripcion": "Casa en Venta   en Godoy Cruz, Mendoza en Africa 138, B° El Cardenal, Godoy Cruz"
+    },
+    {
+        "portal": "Cocucci",
         "titulo": "Casa en Venta   en Maipu, Maipu - Bruno Moron 5511",
         "precio": "USD80.000",
         "ubicacion": "Bruno Moron 5511",
@@ -22,17 +46,5 @@
         "area": "0 m²",
         "image": "https://static.tokkobroker.com/w_pics/8486993_42372298695447535849423797753396455941536860525692991601761838634467959984671.jpg",
         "descripcion": "Casa en Venta   en Godoy Cruz, Mendoza en Lago Argentino 2299 Godoy Cruz"
-    },
-    {
-        "portal": "Cocucci",
-        "titulo": "Casa en Venta   en Las Heras, Mendoza - Cabo Verón",
-        "precio": "USD70.000",
-        "ubicacion": "Cabo Verón",
-        "link": "https://www.cocucci.com.ar/p/8098349-Casa-en-Venta-en-Las-Heras-Cabo-Verón",
-        "beds": "3",
-        "baths": "N/A",
-        "area": "0 m²",
-        "image": "https://static.tokkobroker.com/w_pics/8098349_92668945321340734860963822521033426779614989140195374449923532143329922117072.jpg",
-        "descripcion": "Casa en Venta   en Las Heras, Mendoza en Cabo Verón"
     }
 ]
